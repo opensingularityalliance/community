@@ -7,6 +7,8 @@ body:
       value: |
         This proposal is accepted after seven days unless someone gives a reasoned objection. An objection explains what harm the proposal would do. Not liking it is not enough. Safety questions also need the agreement of two people who did not do the work. [How decisions work](https://github.com/opensingularityalliance/community/blob/main/GOVERNANCE.md#decisions)
 
+        ![Seven dots fill up one after the other, from a proposal on day 1 to an accepted proposal after day 7.](https://raw.githubusercontent.com/opensingularityalliance/community/main/graphics/days.svg)
+
         This issue is public, so please leave out private contact details and confidential material from your employer.
   - type: textarea
     id: what
