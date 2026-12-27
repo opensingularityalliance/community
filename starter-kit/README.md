@@ -70,7 +70,7 @@ Stuck? Ask in [our Discord](https://discord.gg/CzqDfmpT9c) or in the issue. Say 
 | Level | What it means | Find a task |
 |---|---|---|
 | Beginner | One to two hours. You can use a terminal or read carefully. | [Beginner tasks](https://github.com/opensingularityalliance/community/issues?q=is%3Aopen+label%3A%22level%3A+beginner%22) |
-| Intermediate | Half a day to two days. You write some code or compare sources. | [Intermediate tasks](https://github.com/opensingularityalliance/community/issues?q=is%3Aopen+label%3A%22level%3A+intermediate%22) |
+| Intermediate | Two hours to two days. You write some code or compare sources. | [Intermediate tasks](https://github.com/opensingularityalliance/community/issues?q=is%3Aopen+label%3A%22level%3A+intermediate%22) |
 | Expert | Several days, often in a small team. You plan and run an experiment. | [Expert tasks](https://github.com/opensingularityalliance/community/issues?q=is%3Aopen+label%3A%22level%3A+expert%22) |
 
 The levels describe tasks, not people. Start wherever you like.

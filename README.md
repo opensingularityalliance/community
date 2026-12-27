@@ -29,7 +29,7 @@ The [starter kit](starter-kit/) runs a small self-improvement loop on your compu
 send your first pull request and see how contributing works here.
 
 Then choose a level: [beginner](https://github.com/opensingularityalliance/community/issues?q=is%3Aopen+label%3A%22level%3A+beginner%22) (one to two hours),
-[intermediate](https://github.com/opensingularityalliance/community/issues?q=is%3Aopen+label%3A%22level%3A+intermediate%22) (half a day to two days) or
+[intermediate](https://github.com/opensingularityalliance/community/issues?q=is%3Aopen+label%3A%22level%3A+intermediate%22) (two hours to two days) or
 [expert](https://github.com/opensingularityalliance/community/issues?q=is%3Aopen+label%3A%22level%3A+expert%22) (several days). The levels describe tasks, not people.
 
 ## What we do
