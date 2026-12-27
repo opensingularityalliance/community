@@ -27,14 +27,14 @@ We test claims about self-improving AI: openly, safely, and in a way that anyone
 - ✓ **The community is open.** [Ten first tasks](https://github.com/opensingularityalliance/community/issues?q=is%3Aopen+label%3A%22first+task%22) are waiting, about two hours each.
 - ✓ **The material for our first paper is collected:** notes on more than 50 papers about self-improving AI. The paper isn't published yet. That is the next step.
 
-**Next: five milestones.** Click one to see how to check it and where it starts:
+**Next: five milestones. Every empty dot is waiting for someone.** Click one to see how to check it and where it starts:
 
 <picture>
 <source media="(max-width: 600px)" srcset="graphics/milestones-narrow.svg">
-<img src="graphics/milestones.svg" alt="Three check marks for what is already done, then six groups of dots, one after the other: 3 contributions, 20 works, 1 repeated experiment, a starter kit inside a safe boundary, 40 works with 3 repeats, and the goal for 2030, 10 works with a repeat.">
+<img src="graphics/milestones.svg" alt="Three check marks for what is already done, then empty dots that wait to be filled: 3 contributions, 20 works, 1 repeated experiment, a starter kit inside a safe boundary, 40 works with 3 repeats, and the goal for 2030, 10 works with a repeat.">
 </picture>
 
-*After the check marks, every dot is one piece of work, a ring is a repeat. The kit is a symbol. All numbers are targets. There are no dates: the sooner, the better.*
+*An empty dot is work that is still waiting for someone. Each finished piece fills one. A ring is a repeat, the kit is a symbol. There are no dates: the sooner, the better.*
 
 <details>
 <summary><strong>1.</strong> Our first three contributions are submitted to an open benchmark</summary>
