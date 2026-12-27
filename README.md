@@ -11,7 +11,7 @@ and share what we find, including the experiments that failed.
 ## How would you like to take part?
 
 - **Post on the board:** [Ideas](https://github.com/opensingularityalliance/community/discussions/categories/ideas)
-- **Write to Tobias:** hello@opensingularityalliance.org
+- **Pick up or suggest a task:** [Issues](https://github.com/opensingularityalliance/community/issues)
 
 Send a few sentences, a link to your ideas, and your GitHub or another profile. An unfinished idea is welcome, and "just
 listening for now" is a fine answer.

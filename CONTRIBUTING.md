@@ -15,8 +15,8 @@ For anything larger than a small fix, open an issue first so nobody does the wor
 
 ## Tell us how you'd like to take part
 
-Write to hello@opensingularityalliance.org or [post on the board](https://opensingularityalliance.org/join/). Include a link to your ideas and to your
-GitHub or another profile if you have one. An unfinished idea is welcome.
+[Post on the board](https://github.com/opensingularityalliance/community/discussions/categories/ideas) or [open an issue](https://github.com/opensingularityalliance/community/issues) for a concrete task. Include a link to your ideas and to your GitHub or another
+profile. An unfinished idea is welcome.
 
 ## Contributing to RSIBench
 

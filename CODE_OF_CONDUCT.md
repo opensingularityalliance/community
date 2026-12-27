@@ -36,7 +36,7 @@ This Code of Conduct applies within all community spaces, and also applies when 
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement at conduct@opensingularityalliance.org, which is read by Tobias Oberrauch and ⟨name of a second person⟩. All complaints will be reviewed and investigated promptly and fairly.
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement at hello@opensingularityalliance.org. Please don't report them in a public issue or discussion. The address is currently read by Tobias Oberrauch. The role of a second contact is openly advertised, and the name will be added here. You can also report content directly to GitHub. All complaints will be reviewed and investigated promptly and fairly.
 
 All community leaders are obligated to respect the privacy and security of the reporter of any incident.
 

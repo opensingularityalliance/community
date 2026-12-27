@@ -26,7 +26,7 @@ If nobody raises a reasoned objection within seven days, the person is asked. Sa
 
 ## Decisions
 
-- Decisions that affect the Alliance are proposed as a public issue and stay open for comments for seven days.
+- Decisions that affect the Alliance are proposed as a [public issue](https://github.com/opensingularityalliance/community/issues) and stay open for comments for seven days.
 - Without a reasoned objection, the proposal is accepted. Otherwise we look for a version people can live with.
 - If that fails, the core votes and publishes the outcome with reasons. In a tie, the interim lead decides.
 - Safety questions need the agreement of two people who did not do the work, one of them from outside the core where possible.
@@ -39,7 +39,8 @@ alliance later runs a benchmark of its own, rules for held-out tests are added h
 ## Conflicts of interest
 
 Core members disclose employers, funders and projects that could affect their judgement. They don't decide on matters that
-concern them. This applies to the interim lead first: ⟨disclosure by Tobias⟩.
+concern them. This applies to the interim lead first: Tobias Oberrauch works in a leading role in the AI
+industry, speaks here for the Alliance and not for an employer, and doesn't take part in decisions that concern that employer.
 
 ## What comes next
 
