@@ -84,6 +84,7 @@ The plan is proposed, not decided yet: [read it in full and comment](https://git
 
 - **Start with a first task:** [pick one](https://github.com/opensingularityalliance/community/issues?q=is%3Aopen+label%3A%22first+task%22) and reply in the issue. It takes about two hours.
 - **Share an idea or ask a question:** [post on the board](https://github.com/opensingularityalliance/community/discussions/categories/ideas).
+- **Meet people and ask quick questions:** [join our Discord](https://discord.gg/CzqDfmpT9c). It is new and small. Work, ideas and decisions stay here on GitHub, so you can take part without it.
 
 On the board, write a few sentences and add a link to your ideas and to your GitHub or another profile. An unfinished idea is welcome, and "just
 listening for now" is a fine answer.

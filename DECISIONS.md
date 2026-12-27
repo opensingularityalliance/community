@@ -20,6 +20,7 @@ The first 14 entries were decided by the interim lead before there was a public 
 | 2026-12-27 | Larger decisions carry a review date. | Decisions are checked again and don't stay only out of habit. | Interim lead | 2027-06-27 |
 | 2026-12-27 | There are no separate groups for now. Once several groups work side by side, each elects one person to represent it in the core. | Separate groups are not needed yet. | Interim lead | 2027-06-27 |
 | 2026-12-27 | Safety questions need the agreement of two people who did not do the work. | People should not be the only ones to check their own work. | Interim lead | 2027-06-27 |
+| 2026-12-27 | There is a [Discord server](https://discord.gg/CzqDfmpT9c) for questions, calls and working side by side. Work, ideas and decisions stay on GitHub. | People can meet and get quick help. Nobody needs Discord to take part. | Interim lead | 2027-06-27 |
 
 ## Adding an entry
 

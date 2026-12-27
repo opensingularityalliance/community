@@ -3,3 +3,6 @@ contact_links:
   - name: Ideas board
     url: https://github.com/opensingularityalliance/community/discussions/categories/ideas
     about: Introduce yourself, share an idea or ask a question.
+  - name: Discord
+    url: https://discord.gg/CzqDfmpT9c
+    about: Meet people and ask quick questions. Work and decisions stay on GitHub.
