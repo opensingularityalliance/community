@@ -2,12 +2,12 @@ body:
   - type: markdown
     attributes:
       value: |
-        Tell us how you'd like to take part. A few sentences are plenty. This board is public, so please leave out private contact details and confidential material from your employer.
+        We are looking for people who actively contribute: with knowledge, skills, projects or commitment. Tell us what you'd like to contribute. A few sentences are plenty. This board is public, so please leave out private contact details and confidential material from your employer.
   - type: textarea
     id: how
     attributes:
-      label: How would you like to take part?
-      description: For example reproduce a paper, contribute to RSIBench, work on safety, write docs, help organise, or just listen for now.
+      label: What would you like to contribute?
+      description: For example reproduce a paper, contribute to RSIBench, work on safety, write docs or help organise.
     validations:
       required: true
   - type: textarea

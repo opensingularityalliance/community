@@ -2,6 +2,18 @@
 
 Open, verifiable and safe research on self-improving AI.
 
+## We are looking for people who actively contribute
+
+- **Knowledge:** you know the research, or a field that helps us test it.
+- **Skills:** you code, test, write, design or organise.
+- **Projects:** you have work of your own that fits, and you'd like to take it further with others.
+- **Commitment:** you take on a task and finish it.
+
+One of these is enough. You don't need a degree or a title, and small contributions count.
+**[Pick a first task](https://github.com/opensingularityalliance/community/issues?q=is%3Aopen+label%3A%22first+task%22)** or **[tell us what you'd like to contribute](https://github.com/opensingularityalliance/community/discussions/categories/ideas)**.
+
+## What we do
+
 Agents that rewrite their own tools, prompts and memory are improving quickly. Much of the evidence comes from tests their
 authors chose themselves. We help make that evidence stronger: we contribute to open benchmarks, repeat published experiments
 and share what we find, including the experiments that failed.
@@ -13,7 +25,7 @@ and share what we find, including the experiments that failed.
 
 *From a claim to something anyone can check. A picture of the idea, not data.*
 
-**This is an open alliance. If you want to work on this, you're in.**
+**This is an open alliance. If you want to work on this, you're in.** Everything we publish is open for everyone to read.
 
 ## Our goal for 2030
 
@@ -86,8 +98,7 @@ The plan is proposed, not decided yet: [read it in full and comment](https://git
 - **Share an idea or ask a question:** [post on the board](https://github.com/opensingularityalliance/community/discussions/categories/ideas).
 - **Meet people and ask quick questions:** [join our Discord](https://discord.gg/CzqDfmpT9c). It is new and small. Work, ideas and decisions stay here on GitHub, so you can take part without it.
 
-On the board, write a few sentences and add a link to your ideas and to your GitHub or another profile. An unfinished idea is welcome, and "just
-listening for now" is a fine answer.
+On the board, write a few sentences about what you'd like to contribute, and add a link to your ideas and to your GitHub or another profile. An unfinished idea is welcome.
 
 **The more you contribute, the more you get back.** Finish a first task, however small, and you are invited as a member, with access to
 the shared workspace. Keep contributing and you can run your own projects. There are no points and no rankings.
@@ -98,7 +109,7 @@ the shared workspace. Keep contributing and you can run your own projects. There
 <img src="graphics/stages.svg" alt="Rings of dots around one centre. A path leads from Open through Member and Contributor to Core.">
 </picture>
 
-*You start outside, and staying there is fine. Finished work opens the next step. The number of dots has no meaning.*
+*You start outside. Finished work opens the next step. The number of dots has no meaning.*
 
 ## What's in it for you
 
