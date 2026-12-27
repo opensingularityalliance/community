@@ -8,6 +8,54 @@ and share what we find, including the experiments that failed.
 
 **This is an open alliance. If you want to work on this, you're in.**
 
+## Our goal for 2030
+
+**Nobody has to take claims about self-improving AI on trust.**
+
+We test claims about self-improving AI: openly, safely, and in a way that anyone can repeat. Five milestones lead there. Click one to see how to check it and where it starts:
+
+<details>
+<summary><strong>By 31 March 2027:</strong> our first three contributions are submitted to an open benchmark</summary>
+
+- **How to check:** A public list links to each submission and shows its status, including "declined" or "already solved". The examples are in the task issues.
+- **First step:** The interim lead compares the prepared correction with the newest RSIBench version and submits it.
+
+</details>
+
+<details>
+<summary><strong>By 30 September 2027:</strong> an open table shows how self-improving AI is tested</summary>
+
+- **How to check:** The table can be downloaded. Every answer names the place in the source.
+- **First step:** Fill in the notes for one paper ([issue 8](https://github.com/opensingularityalliance/community/issues/8)).
+
+</details>
+
+<details>
+<summary><strong>By 31 March 2028:</strong> one published experiment is repeated from start to finish</summary>
+
+- **How to check:** A public folder holds the code, exact model version, budget, safety limits, every run and a one-page summary. The summary lists every difference from the original.
+- **First step:** Finish the template for such reports ([issue 9](https://github.com/opensingularityalliance/community/issues/9)).
+
+</details>
+
+<details>
+<summary><strong>By 31 December 2028:</strong> a safe starter kit lets others do the same</summary>
+
+- **How to check:** On the kind of computer named in the guide, its commands run the experiment from milestone 3 again, or a small example of our own if there is none. The included tests show that each limit works.
+- **First step:** During milestone 3, write down every command, error and open question.
+
+</details>
+
+<details>
+<summary><strong>By 31 December 2029:</strong> the public record opens</summary>
+
+- **How to check:** Each entry has a source, a date and a status. All data can be downloaded, and every correction stays visible.
+- **First step:** Write a one-page rule for which claims belong in the record.
+
+</details>
+
+These dates are targets, not forecasts. The plan is proposed, not decided yet: [read it in full and comment](https://github.com/opensingularityalliance/community/issues/14) until 3 January 2027.
+
 ## How would you like to take part?
 
 - **Start with a first task:** [pick one](https://github.com/opensingularityalliance/community/issues?q=is%3Aopen+label%3A%22first+task%22) and reply in the issue. It takes about two hours.
