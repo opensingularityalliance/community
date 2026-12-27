@@ -1,8 +1,9 @@
 # Contributing
 
-> Draft, not in effect yet.
-
 This is an open alliance. If you want to work on this, you're in. You don't need permission to start.
+
+New here? Pick a [first task](https://github.com/opensingularityalliance/community/issues?q=is%3Aopen+label%3A%22first+task%22) and reply in the issue.
+It takes about two hours, and finishing one makes you a member.
 
 ## Ways to help
 
@@ -11,15 +12,36 @@ This is an open alliance. If you want to work on this, you're in. You don't need
 - **Write** docs, fix explanations, review.
 - **Organise** a sprint or a call.
 
-New here? Pick an issue labelled `first task`. It takes about two hours, and finishing one makes you a member. How that works is described in
-[Governance](GOVERNANCE.md).
-
 For anything larger than a small fix, open an issue first so nobody does the work twice.
+
+## What's in it for you
+
+Taking part is voluntary and unpaid. We don't promise payment. This is what we do promise:
+
+- **Your name on your work.** Every result we publish names the people who worked on it, with a link to their profile, unless you
+  prefer not to be named.
+- **Co-authorship.** If you do a substantial part of one of our reports or papers, you are offered a place as co-author. Substantial
+  means you designed the study, ran or analysed a main part of it, wrote a main section, or built code the result depends on. We make
+  the offer before you start and agree in the issue who does what. If the work changes, we update the agreement there.
+- **Your work stays yours.** You keep your copyright and license your contribution under the [project license](#licenses). There is no
+  agreement that signs it over to us.
+- **A written reference.** On request, a person of the core confirms in writing what you contributed, with links. It covers work that
+  can be seen in public.
+- **Help with your own ideas.** Members get feedback on their ideas in the shared workspace, and can look for people to work with there.
+- **A fair share.** If the Alliance ever receives money or computing time, how it is used is decided in public, and the people who do
+  the work come first.
+
+We are volunteers, so a reference or feedback can take a few weeks. Other projects, such as RSIBench, have their own rules for credit and authorship.
 
 ## Tell us how you'd like to take part
 
 [Post on the board](https://github.com/opensingularityalliance/community/discussions/categories/ideas) or [open an issue](https://github.com/opensingularityalliance/community/issues) for a concrete task. Include a link to your ideas and to your GitHub or another
 profile. An unfinished idea is welcome.
+
+## Proposing a decision
+
+Would your idea change something for the whole Alliance? [Open a proposal](https://github.com/opensingularityalliance/community/issues/new?template=proposal.yml). It is accepted after seven days unless
+someone gives a reasoned objection. [How decisions work](GOVERNANCE.md#decisions)
 
 ## Contributing to RSIBench
 
@@ -31,7 +53,7 @@ its [security policy](https://github.com/AgentExams/RSIBench/blob/main/SECURITY.
 
 1. Fork, branch, and open a pull request that explains why the change is needed.
 2. Sign off every commit with `git commit -s`. This certifies the [Developer Certificate of Origin](https://developercertificate.org/). There is no CLA.
-3. One other person reviews before merging.
+3. One other person reviews before merging. [While the core has no other members](GOVERNANCE.md#while-the-core-has-no-other-members), there can be exceptions.
 
 ## Reporting results
 
@@ -51,6 +73,11 @@ Tasks or tools for cyberattacks, or for biological, chemical or other weapons.
 
 ## Licenses
 
-Code and models: Apache 2.0. Documentation: CC BY 4.0. Contributions to other projects follow their licenses.
+Contributions to our own projects use these licenses:
+
+- Code and models: Apache 2.0
+- Documentation: CC BY 4.0
+
+Contributions to other projects follow their licenses.
 
 Everyone follows the [Code of Conduct](CODE_OF_CONDUCT.md).

@@ -30,5 +30,5 @@ body:
     attributes:
       label: Code of Conduct
       options:
-        - label: I agree to the [Code of Conduct](https://opensingularityalliance.org/conduct/).
+        - label: I agree to the [Code of Conduct](https://github.com/opensingularityalliance/community/blob/main/CODE_OF_CONDUCT.md).
           required: true

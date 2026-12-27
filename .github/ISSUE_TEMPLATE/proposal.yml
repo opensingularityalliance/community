@@ -1,0 +1,45 @@
+name: Proposal
+description: Propose a decision that affects the Alliance.
+title: "Proposal: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This proposal is accepted after seven days unless someone gives a reasoned objection. An objection explains what harm the proposal would do. Not liking it is not enough. Safety questions also need the agreement of two people who did not do the work. [How decisions work](https://github.com/opensingularityalliance/community/blob/main/GOVERNANCE.md#decisions)
+
+        This issue is public, so please leave out private contact details and confidential material from your employer.
+  - type: textarea
+    id: what
+    attributes:
+      label: What do you propose?
+      description: One or two sentences that can be put into practice as written.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why?
+      description: What problem does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: affected
+    attributes:
+      label: Who is affected?
+      description: Name the groups, projects or documents.
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: What could go wrong?
+      description: Include how the decision could be undone. If you are not sure, say so.
+    validations:
+      required: true
+  - type: input
+    id: review
+    attributes:
+      label: Review date
+      description: For larger decisions, the date when we check whether this still makes sense. Usually six months from now. Leave it empty for small ones.
+    validations:
+      required: false

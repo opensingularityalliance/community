@@ -1,0 +1,30 @@
+name: Task
+description: Suggest a piece of work that somebody can pick up.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        To take a task, reply in its issue. If nothing happens for 14 days, the task is free again.
+
+        This issue is public, so please leave out private contact details and confidential material from your employer.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What should exist or be known afterwards, and why does it help?
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: A result that somebody else can check.
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: What you need
+      description: For example skills, software, hardware or access, and roughly how much time.
+    validations:
+      required: false

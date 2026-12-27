@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ideas board
+    url: https://github.com/opensingularityalliance/community/discussions/categories/ideas
+    about: Introduce yourself, share an idea or ask a question.
