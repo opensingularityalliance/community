@@ -54,7 +54,7 @@ We test claims about self-improving AI: openly, safely, and in a way that anyone
 
 <picture>
 <source media="(max-width: 600px)" srcset="graphics/milestones-narrow.svg">
-<img src="graphics/milestones.svg" alt="Three check marks for what is already done, then empty dots that wait to be filled: 3 contributions, 20 works, 1 repeated experiment, a starter kit inside a safe boundary, 40 works with 3 repeats, and the goal for 2030, 10 works with a repeat.">
+<img src="graphics/milestones.svg" alt="Three check marks for what is already done, then dots that wait to be filled: 3 contributions, one of them submitted, 20 works, 1 repeated experiment, a starter kit inside a safe boundary, 40 works with 3 repeats, and the goal for 2030, 10 works with a repeat.">
 </picture>
 
 *An empty dot is work that is still waiting for someone. Each finished piece fills one. A ring is a repeat, the kit is a symbol. There are no dates: the sooner, the better.*
@@ -63,7 +63,7 @@ We test claims about self-improving AI: openly, safely, and in a way that anyone
 <summary><strong>1.</strong> Our first three contributions are submitted to an open benchmark</summary>
 
 - **How to check:** A public list links to each submission and shows its status, including "declined" or "already solved". The examples are in the task issues.
-- **First step:** The interim lead compares the prepared correction with the newest RSIBench version and submits it.
+- **Submitted so far:** One of three. A [correction to the RSIBench documentation](https://github.com/AgentExams/RSIBench/pull/4), sent on 27 December 2026. Its maintainers haven't replied yet.
 
 </details>
 
