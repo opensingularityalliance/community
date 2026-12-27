@@ -1,4 +1,15 @@
-# Open Singularity Alliance
+<h1>
+<picture>
+<source media="(max-width: 600px)" srcset="graphics/hero-narrow.svg">
+<img src="graphics/hero.svg" width="100%" alt="Open Singularity Alliance. Does AI that improves itself really get better? We check, together and in the open.">
+</picture>
+</h1>
+
+<p>
+<a href="https://github.com/opensingularityalliance/community/issues?q=is%3Aopen+label%3A%22first+task%22"><img src="graphics/button-task.svg" height="48" alt="Pick a first task"></a>
+<a href="https://discord.gg/CzqDfmpT9c"><img src="graphics/button-discord.svg" height="48" alt="Join our Discord"></a>
+<a href="https://github.com/opensingularityalliance/community/discussions/categories/ideas"><img src="graphics/button-idea.svg" height="48" alt="Share an idea"></a>
+</p>
 
 Open, verifiable and safe research on self-improving AI.
 
