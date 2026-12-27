@@ -11,6 +11,23 @@ No members are named yet. They are listed here once they have agreed.
 
 **The interim lead** is Tobias Oberrauch, who started the Alliance.
 
+## Taking part
+
+The more you contribute, the more you get back. What counts is finished work that others can see. There are no points and no rankings.
+
+| | How you get there | What you get |
+|---|---|---|
+| **Open** | You're already there | Read everything public, post on the board, take on tasks |
+| **Member** | One finished contribution, however small | Access to the shared workspace, credit by name, feedback on your ideas |
+| **Contributor** | Several contributions, or a task you look after | Write access, your own projects, priority for shared computing time once there is any |
+| **Core** | You're asked, see below | A say in decisions, access to confidential topics |
+
+Running code isn't the only way to contribute. Better docs, a repeated experiment that failed, answered questions, moderation and organising
+a call count as well.
+
+Tasks are claimed in the issue. If nothing happens for 14 days, the task is free again. After six months without a contribution,
+access goes back to "Open", and the next contribution restores it. Reading along in public is always fine.
+
 ## How the core grows
 
 The core grows out of the Alliance. A core member suggests someone who is already involved, and a second member supports it.

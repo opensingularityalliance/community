@@ -16,7 +16,9 @@ and share what we find, including the experiments that failed.
 Send a few sentences, a link to your ideas, and your GitHub or another profile. An unfinished idea is welcome, and "just
 listening for now" is a fine answer.
 
-People who take part are invited as members. Members also see the shared workspace, where work in progress is discussed.
+**The more you contribute, the more you get back.** Finish a first task, however small, and you are invited as a member, with access to
+the shared workspace. Keep contributing and you can run your own projects. There are no points and no rankings.
+[How this works in detail](GOVERNANCE.md#taking-part)
 
 ## Where we start
 

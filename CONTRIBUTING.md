@@ -11,6 +11,9 @@ This is an open alliance. If you want to work on this, you're in. You don't need
 - **Write** docs, fix explanations, review.
 - **Organise** a sprint or a call.
 
+New here? Pick an issue labelled `first task`. It takes about two hours, and finishing one makes you a member. How that works is described in
+[Governance](GOVERNANCE.md).
+
 For anything larger than a small fix, open an issue first so nobody does the work twice.
 
 ## Tell us how you'd like to take part
