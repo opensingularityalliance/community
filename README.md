@@ -23,6 +23,15 @@ Open, verifiable and safe research on self-improving AI.
 One of these is enough. You don't need a degree or a title, and small contributions count.
 **[Pick a first task](https://github.com/opensingularityalliance/community/issues?q=is%3Aopen+label%3A%22first+task%22)** or **[tell us what you'd like to contribute](https://github.com/opensingularityalliance/community/discussions/categories/ideas)**.
 
+## Start in a minute
+
+The [starter kit](starter-kit/) runs a small self-improvement loop on your computer, with nothing to install and no AI model. You change one rule,
+send your first pull request and see how contributing works here.
+
+Then choose a level: [beginner](https://github.com/opensingularityalliance/community/issues?q=is%3Aopen+label%3A%22level%3A+beginner%22) (one to two hours),
+[intermediate](https://github.com/opensingularityalliance/community/issues?q=is%3Aopen+label%3A%22level%3A+intermediate%22) (half a day to two days) or
+[expert](https://github.com/opensingularityalliance/community/issues?q=is%3Aopen+label%3A%22level%3A+expert%22) (several days). The levels describe tasks, not people.
+
 ## What we do
 
 Agents that rewrite their own tools, prompts and memory are improving quickly. Much of the evidence comes from tests their
