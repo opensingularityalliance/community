@@ -2,6 +2,8 @@
 
 Decisions that affect the Alliance, newest at the bottom. How we decide is described in [Governance](GOVERNANCE.md).
 
+**Not decided yet:** [open proposals](https://github.com/opensingularityalliance/community/issues?q=is%3Aissue+is%3Aopen+label%3Aproposal). Each one is open for objections for at least seven days. Once it is decided, the result is added here.
+
 The first 14 entries were decided by the interim lead before there was a public process. They have no proposal issue. Anyone can propose a change to them at any time.
 
 | Date | Decision | Reason | Who decided | Review date |

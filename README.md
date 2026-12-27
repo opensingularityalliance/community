@@ -140,7 +140,7 @@ We start by contributing to [RSIBench](https://github.com/AgentExams/RSIBench), 
 
 </details>
 
-This is a summary. The binding text is [Governance](GOVERNANCE.md). See also [Roles](ROLES.md) and the [decision log](DECISIONS.md).
+This is a summary. The binding text is [Governance](GOVERNANCE.md). See also [Roles](ROLES.md) and the [decision log](DECISIONS.md). Not decided yet: [open proposals](https://github.com/opensingularityalliance/community/issues?q=is%3Aissue+is%3Aopen+label%3Aproposal).
 
 Anyone can [open a proposal](https://github.com/opensingularityalliance/community/issues/new?template=proposal.yml). It is accepted unless someone gives a reasoned objection within seven days.
 
